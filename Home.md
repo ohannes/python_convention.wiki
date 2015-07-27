@@ -58,14 +58,14 @@ See also **Naming**
 > company_name = "My Company"<br/><br/>
 > secondary_factor = 2.05<br/><br/>
 > ordinal_numbers = [<br/>
->     "First",<br/>
->     "Second",<br/>
->     "Third"<br/>
+> <pre>&#x09;"First",</pre>
+> <pre>&#x09;"Second",</pre>
+> <pre>&#x09;"Third"</pre>
 > ]<br/><br/>
 > ordinal_numbers_map = {<br/>
->     "First": 1,<br/>
->     "Second": 2,<br/>
->     "Third": 3<br/>
+> <pre>&#x09;"First": 1,</pre>
+> <pre>&#x09;"Second": 2,</pre>
+> <pre>&#x09;"First": 3</pre>
 > }<br/><br/>
 > city_town_pair = ("Ankara", "Ulus")<br/><br/>
 > PI = 3.14<br/><br/>
@@ -80,14 +80,14 @@ See also **Naming**
 > sec_fac = 2.05<br/><br/>
 > scfctr = 2.05<br/><br/>
 > number_array = [<br/>
->     "First",<br/>
->     "Second",<br/>
->     "Third"<br/>
+> <pre>&#x09;"First",</pre>
+> <pre>&#x09;"Second",</pre>
+> <pre>&#x09;"Third"</pre>
 > ]<br/><br/>
 > x = {<br/>
->     "First": 1,<br/>
->     "Second": 2,<br/>
->     "Third": 3<br/>
+> <pre>&#x09;"First": 1,</pre>
+> <pre>&#x09;"First": 2,</pre>
+> <pre>&#x09;"First": 3</pre>
 > }<br/><br/>
 > pair = ("Ankara", "Ulus")<br/><br/>
 > Pi = 3.14<br/><br/>
@@ -299,38 +299,38 @@ Initialization of arrays and dictionaries must be done in the example below.
 **Correct**
 
 > messages = [ <br/>
->     "First Message",<br/>
->     "Second Message",<br/>
->     "Third Message"<br/>
+> <pre>&#x09;"First Message",</pre>
+> <pre>&#x09;"Second Message",</pre>
+> <pre>&#x09;"Third Message"</pre>
 > ]<br/><br/>
 
 > messages_map = {<br/>
->     "First Message": 1,<br/>
->     "Second Message": 2,<br/>
->     "Third Message": 3<br/>
+> <pre>&#x09;"First Message": 1,</pre>
+> <pre>&#x09;"Second Message": 2,</pre>
+> <pre>&#x09;"Third Message": 3</pre>
 > }<br/>
 
 **Incorrect**
 
 > messages = ["First Message",<br/>
->     "Second Message",<br/>
->     "Third Message"<br/>
+> <pre>&#x09;"Second Message",</pre>
+> <pre>&#x09;"Third Message"</pre>
 > ]<br/><br/>
 
 > messages = ["First Message",<br/>
->     "Second Message",<br/>
->     "Third Message"]<br/><br/>
+> <pre>&#x09;"Second Message",</pre>
+> <pre>&#x09;"Third Message"]</pre><br/>
 
 > messages = ["First Message", "Second Message", "Third Message"]<br/><br/>
 
 > messages_map = {"First Message": 1,<br/>
->     "Second Message": 2,<br/>
->     "Third Message": 3<br/>
+> <pre>&#x09;"Second Message": 2,</pre>
+> <pre>&#x09;"Third Message": 3</pre>
 > }<br/><br/>
 
 > messages_map = {"First Message": 1,<br/>
->     "Second Message": 2,<br/>
->     "Third Message": 3}<br/><br/>
+> <pre>&#x09;"Second Message": 2,</pre>
+> <pre>&#x09;"Third Message": 3</pre><br/>
 
 > messages_map = {"First Message": 1, "Second Message": 2, "Third Message": 3}
 
