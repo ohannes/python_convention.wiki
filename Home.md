@@ -373,7 +373,7 @@ Use indentation for each line (logical comment blocks can be seperated with inde
 > This is comment line 2<br/>
 > This is comment line 3'''<br/><br/>
 
-> '''This is comment line'''<br/>
+> '''This is comment line'''<br/><br/>
 
 > """<br/>
 > This is comment line<br/>
